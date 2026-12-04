@@ -1,0 +1,6 @@
+streamlit
+googlemaps
+numpy
+pandas
+folium
+streamlit-folium
